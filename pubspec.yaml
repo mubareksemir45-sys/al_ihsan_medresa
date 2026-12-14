@@ -1,0 +1,44 @@
+name: al_ihsan_madrasa
+description: AL-IHSAN Madrasa Management System - Amharic-first, offline, Ethiopian calendar.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  provider: ^6.1.2
+  share_plus: ^10.0.0
+  file_picker: ^8.1.2
+  pdf: ^3.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: NotoSansEthiopic
+      fonts:
+        - asset: assets/fonts/NotoSansEthiopic-Regular.ttf
+        - asset: assets/fonts/NotoSansEthiopic-Bold.ttf
+          weight: 700
+    - family: NotoNaskhArabic
+      fonts:
+        - asset: assets/fonts/NotoNaskhArabic-Regular.ttf
+        - asset: assets/fonts/NotoNaskhArabic-Bold.ttf
+          weight: 700
+    - family: DejaVuSans
+      fonts:
+        - asset: assets/fonts/DejaVuSans-Regular.ttf
+        - asset: assets/fonts/DejaVuSans-Bold.ttf
+          weight: 700
